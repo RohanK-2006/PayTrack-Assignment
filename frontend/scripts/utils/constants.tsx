@@ -1,4 +1,4 @@
-export const URL = "http://192.168.29.134:5000";
+export const URL = "https://paytrack-assignment.onrender.com";
 
 export const DashboardScreens = {
     Dashboard: "Dashboard",
